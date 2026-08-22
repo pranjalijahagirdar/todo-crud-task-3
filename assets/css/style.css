@@ -1,0 +1,14 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+h1{
+    background-color:aquamarine;
+    color:black;
+    border:2px solid black;
+    text-align:center;
+    padding:9px;
+
+}
